@@ -1,4 +1,69 @@
 
+## [v1.4.1](https://github.com/camalot/xget-action/releases/tag/vv1.4.1) - 2026-12-13
+
+### 🐛 BUG FIXES
+
+
+#### _CODEQL_
+- Update action tag -[@camalot](https://github.com/camalot)
+
+
+#### _TASKFILE_
+- Trust raw url -[@camalot](https://github.com/camalot)
+
+#### _GENERAL_
+
+- Update reference -[@camalot](https://github.com/camalot)
+
+- Use https since workflows dont have a private key for ssh -[@camalot](https://github.com/camalot)
+
+- Use https since workflows dont have a private key for ssh -[@camalot](https://github.com/camalot)
+
+- Taskfile fixes -[@camalot](https://github.com/camalot)
+
+- Security codeql scan [#5](https://github.com/camalot/xget-action/issues/5)  -[@camalot](https://github.com/camalot)
+
+- Release workflow fix -[@camalot](https://github.com/camalot)
+
+
+### ⚙️ MISCELLANEOUS TASKS
+
+
+#### _BUILD_
+- Update build dist/ -[@camalot](https://github.com/camalot)
+
+#### _GENERAL_
+
+- Rebuild dist -[@github-actions[bot]](https://github.com/github-actions[bot])
+
+
+## GitHub
+
+### 💛 Contributors
+
+
+- [@camalot](https://github.com/camalot)
+- [@github-actions[bot]](https://github.com/github-actions[bot])
+## 📈 Commit Statistics
+
+
+- `10` commits contributed to the release.
+- `55` days have passed between the first and last commit.
+- `10` commits parsed as conventional.
+- `1` linked issue detected in commits.
+  - [#5](https://github.com/camalot/xget-action/issues/5) (referenced 1 time)
+- `56` days  have passed between releases.
+
+
+![Statistics](https://quickchart.io/chart?c={type:'bar',data:{labels:['Commits','Contributors','Days%20Between%20Commits','Conventional%20Commits','Referenced%20Links','Days%20Since%20Last%20Release'],datasets:[{label:'Release',data:[10,2,55,10,1,56]}]}})
+
+
+
+---
+
+
+**Full Changelog**: https://github.com/camalot/xget-action/compare/v1.4.0...v1.4.1
+
 ## [v1.4.0](https://github.com/camalot/xget-action/releases/tag/vv1.4.0) - 2026-10-18
 
 ### 🚀 FEATURES
