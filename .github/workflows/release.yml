@@ -129,8 +129,12 @@ jobs:
       # Required so the composite action under ./.github/actions/version/release
       # is available on disk; the action itself does its own full-history
       # checkout with credentials.
+      # Check out the branch tip, not the dispatch SHA: the build job may have
+      # pushed a "rebuild dist" commit, and releasing from the stale SHA makes
+      # the changelog push non-fast-forward.
       - uses: actions/checkout@v7
         with:
+          ref: ${{ github.ref_name }}
           fetch-depth: 0
           persist-credentials: false
       - name: Tag, changelog, and GitHub Release
