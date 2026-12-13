@@ -18,7 +18,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: crate-ci/typos@v1.52.0
+      - uses: crate-ci/typos@v1.52.2
         with:
           config: .typos.toml
 
@@ -42,9 +42,9 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - uses: pnpm/action-setup@v5
+      - uses: pnpm/action-setup@v6
         with:
-          version: 12.14.0
+          version: 12.29.0
 
       - uses: actions/setup-node@v7
         with:
@@ -75,9 +75,9 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - uses: pnpm/action-setup@v5
+      - uses: pnpm/action-setup@v6
         with:
-          version: 12.14.0
+          version: 12.29.0
 
       - uses: actions/setup-node@v7
         with:
