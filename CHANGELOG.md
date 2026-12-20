@@ -1,4 +1,44 @@
 
+## [v1.4.2](https://github.com/camalot/xget-action/releases/tag/vv1.4.2) - 2026-12-20
+
+### ⚙️ MISCELLANEOUS TASKS
+
+
+#### _ACTION_
+- Use the pnpm in package.json -[@camalot](https://github.com/camalot)
+
+#### _GENERAL_
+
+- Remove other reference to pnpm version -[@camalot](https://github.com/camalot)
+
+- Perform build before push -[@camalot](https://github.com/camalot)
+
+
+## GitHub
+
+### 💛 Contributors
+
+
+- [@camalot](https://github.com/camalot)
+## 📈 Commit Statistics
+
+
+- `3` commits contributed to the release.
+- `0` days have passed between the first and last commit.
+- `3` commits parsed as conventional.
+- `0` linked issues detected in commits.
+- `7` days  have passed between releases.
+
+
+![Statistics](https://quickchart.io/chart?c={type:'bar',data:{labels:['Commits','Contributors','Days%20Between%20Commits','Conventional%20Commits','Referenced%20Links','Days%20Since%20Last%20Release'],datasets:[{label:'Release',data:[3,1,0,3,0,7]}]}})
+
+
+
+---
+
+
+**Full Changelog**: https://github.com/camalot/xget-action/compare/v1.4.1...v1.4.2
+
 ## [v1.4.1](https://github.com/camalot/xget-action/releases/tag/vv1.4.1) - 2026-12-13
 
 ### 🐛 BUG FIXES
