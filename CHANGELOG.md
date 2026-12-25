@@ -1,3 +1,60 @@
+
+## [v1.4.3](https://github.com/camalot/xget-action/releases/tag/vv1.4.3) - 2026-12-25
+
+### 🐛 BUG FIXES
+
+#### _GENERAL_
+
+- Action ci fixes -[@camalot](https://github.com/camalot)
+
+- Enable comment and summary -[@camalot](https://github.com/camalot)
+
+- Reference to eslint.config -[@camalot](https://github.com/camalot)
+
+- Lint editorconfig fixes -[@camalot](https://github.com/camalot)
+
+- Remove the version in the workflow for pnpm -[@camalot](https://github.com/camalot)
+
+- Remove the version in the workflow for pnpm -[@camalot](https://github.com/camalot)
+
+- Update lock file -[@camalot](https://github.com/camalot)
+
+- Build first as required -[@camalot](https://github.com/camalot)
+
+
+### ⚙️ MISCELLANEOUS TASKS
+
+#### _GENERAL_
+
+- Action version pinning -[@camalot](https://github.com/camalot)
+
+- Merge latest to branch -[@camalot](https://github.com/camalot)
+
+
+## GitHub
+
+### 💛 Contributors
+
+
+- [@camalot](https://github.com/camalot)
+## 📈 Commit Statistics
+
+
+- `10` commits contributed to the release.
+- `0` days have passed between the first and last commit.
+- `10` commits parsed as conventional.
+- `0` linked issues detected in commits.
+- `5` days  have passed between releases.
+
+
+![Statistics](https://quickchart.io/chart?c={type:'bar',data:{labels:['Commits','Contributors','Days%20Between%20Commits','Conventional%20Commits','Referenced%20Links','Days%20Since%20Last%20Release'],datasets:[{label:'Release',data:[10,1,0,10,0,5]}]}})
+
+
+
+---
+
+
+**Full Changelog**: https://github.com/camalot/xget-action/compare/v1.4.2...v1.4.3
 ## [v1.4.2](https://github.com/camalot/xget-action/releases/tag/vv1.4.2) - 2026-12-20
 
 ### ⚙️ MISCELLANEOUS TASKS
