@@ -14,7 +14,7 @@ jobs:
       checks: write
       pull-requests: write
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
           persist-credentials: false
@@ -23,7 +23,7 @@ jobs:
           config: .typos.toml
 
       - name: Lint Codebase
-        uses: camalot/actions/smells/lint@v1
+        uses: camalot/actions/smells/lint@v1.9.1
         with:
           # Cannot use the default GITHUB_TOKEN as it cannot read from other repositories
           token: ${{ github.token }}
@@ -37,29 +37,31 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
           persist-credentials: false
 
-      - uses: pnpm/action-setup@v6
+      - uses: pnpm/action-setup@v6.1.1
         with:
           version: 12
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .nvmrc
           cache: pnpm
 
-      - uses: go-task/setup-task@v2
+      - uses: go-task/setup-task@v2.2.0
 
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm test
+      - shell: bash
+        run: pnpm install --frozen-lockfile
+      - shell: bash
+        run: pnpm test
 
-      - uses: camalot/actions/smells/test/coverage@v1
+      - uses: camalot/actions/smells/test/coverage@v1.9.1
 
       - name: Upload coverage reports to Codecov
-        uses: codecov/codecov-action@v7
+        uses: codecov/codecov-action@v7.2.0
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
 
@@ -70,28 +72,31 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
           persist-credentials: false
 
-      - uses: pnpm/action-setup@v6
+      - uses: pnpm/action-setup@v6.1.1
         with:
           version: 12
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .nvmrc
           cache: pnpm
 
-      - uses: go-task/setup-task@v2
+      - uses: go-task/setup-task@v2.2.0
 
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm run build
+      - shell: bash
+        run: pnpm install --frozen-lockfile
+      - shell: bash
+        run: pnpm run build
 
       # dist/ is the distributed artifact for this action; fail if a
       # contributor forgot to commit the rebuilt output.
       - name: Verify dist/ is up to date
+        shell: bash
         run: |
           if [ -n "$(git status --porcelain dist/)" ]; then
             echo "::error::dist/ is out of date. Run 'pnpm run build' and commit the result."

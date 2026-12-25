@@ -36,7 +36,7 @@ Linux build; do not use it on Windows or macOS to regenerate committed bundles.
 
 ```yaml
 - name: Install a tool with xget
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: junegunn/fzf
 ```
@@ -49,7 +49,7 @@ packages:
 
 ```yaml
 - name: Setup xget
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
 
 - name: Install multiple tools
   shell: bash
@@ -62,7 +62,7 @@ packages:
 
 ```yaml
 - name: Install a tool with xget
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     xget-version: v2.0.0
     package: BurntSushi/ripgrep
@@ -72,7 +72,7 @@ packages:
 
 ```yaml
 - name: Install a tagged release
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: zyedidia/micro
     tag: nightly
@@ -80,7 +80,7 @@ packages:
 
 ```yaml
 - name: Install including prereleases
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: ogham/exa
     prerelease: true
@@ -94,14 +94,14 @@ including `~`/`re:` regex prefixes and `^`/`not:` negation prefixes):
 
 ```yaml
 - name: Install a musl build
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: ogham/exa
     asset-filters: |
       ^musl
 
 - name: Install while ignoring checksum/sbom assets
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: tacocontent/ironstate
     asset-filters: |
@@ -117,7 +117,7 @@ disable verification:
 
 ```yaml
 - name: Install without verification
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: junegunn/fzf
     skip-verify: true
@@ -127,13 +127,13 @@ disable verification:
 
 ```yaml
 - name: Extract a specific file
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: neovim/neovim
     file-filter: 'nvim'
 
 - name: Extract all files
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: junegunn/fzf
     all-files: true
@@ -143,7 +143,7 @@ disable verification:
 
 ```yaml
 - name: Install and rename
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: BurntSushi/ripgrep
     binary: rg2
@@ -153,7 +153,7 @@ disable verification:
 
 ```yaml
 - name: Install from GitLab
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: gitlab-org/cli
     provider: gitlab
@@ -166,7 +166,7 @@ so include anything you still need (e.g. `--non-interactive`):
 
 ```yaml
 - name: Install with custom arguments
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: junegunn/fzf
     args: |
@@ -183,7 +183,7 @@ repositories). Supply a different token if needed:
 
 ```yaml
 - name: Install with a custom token
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: camalot/xget
     token: ${{ secrets.MY_PAT }}
@@ -194,7 +194,7 @@ repositories). Supply a different token if needed:
 ```yaml
 - name: Install a tool with xget
   id: xget
-  uses: camalot/xget-action@v1
+  uses: camalot/xget-action@v1.4.2
   with:
     package: junegunn/fzf
 
