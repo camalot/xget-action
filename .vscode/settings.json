@@ -1,7 +1,5 @@
 {
-  "cSpell.words": [
-    "camalot"
-  ],
+  "cSpell.words": ["camalot"],
   "workspaceTasks.enabledTaskTypes": {
     "ant": false,
     "ruby": false,

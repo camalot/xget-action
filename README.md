@@ -9,12 +9,12 @@ binary from a GitHub release.
 ## What it does
 
 1. Resolves the requested `xget` version (or the latest release) and
-  downloads the matching binary for the runner's OS/architecture.
+   downloads the matching binary for the runner's OS/architecture.
 2. Caches the downloaded `xget` binary using `actions/cache`, so subsequent
-  runs (and jobs) restore it instead of re-downloading.
+   runs (and jobs) restore it instead of re-downloading.
 3. If a `package` input is given, runs `xget` with it and the other options to
-  install the target binary to `/usr/local/bin`. If `package` is omitted,
-  `xget` is installed and left on `PATH` without being run.
+   install the target binary to `/usr/local/bin`. If `package` is omitted,
+   `xget` is installed and left on `PATH` without being run.
 
 ## Development
 
@@ -204,29 +204,29 @@ repositories). Supply a different token if needed:
 
 ## Inputs
 
-| Name | Required | Default | Description |
-| --- | --- | --- | --- |
-| `xget-version` | no | `latest` | Version of `xget` to install, e.g. `v2.0.0`. |
-| `token` | no | `${{ github.token }}` | GitHub token used for authentication when resolving/downloading releases. |
-| `package` | no | `` (none) | Package to install with `xget`, e.g. `owner/repo`. If omitted, only setup (install + `PATH`) is performed. |
-| `tag` | no | `` (latest) | Tagged release of the package to install. Maps to `--tag`. |
-| `binary` | no | `` (none) | Rename a single extracted file to this name, keeping its extension. Ignored when multiple files are extracted. Maps to `--binary`. |
-| `prerelease` | no | `false` | Whether to include prerelease versions of the package. Maps to `--pre-release`. |
-| `asset-filters` | no | `` (none) | Filters to apply to package assets; one matcher per line. Each line maps to `--asset`. |
-| `file-filter` | no | `` (none) | Glob selecting which files to extract from the archive. Maps to `--file`. |
-| `all-files` | no | `false` | Extract all candidate files from the archive. Maps to `--all`. |
-| `ignore` | no | `` (none) | Patterns of assets to ignore; one matcher per line. Each line maps to `--ignore`. |
-| `skip-verify` | no | `false` | Whether to skip verification of the downloaded package. Verification (`--verify`) is performed by default. |
-| `provider` | no | `` (GitHub) | Release source profile to use: `github`, `gitlab`, or a named profile from the xget config. Maps to `--provider`. |
-| `args` | no | `` (none) | Arguments to pass to `xget` after the package, one per line. When set, **no other flags are added automatically**. |
+| Name            | Required | Default               | Description                                                                                                                        |
+| --------------- | -------- | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `xget-version`  | no       | `latest`              | Version of `xget` to install, e.g. `v2.0.0`.                                                                                       |
+| `token`         | no       | `${{ github.token }}` | GitHub token used for authentication when resolving/downloading releases.                                                          |
+| `package`       | no       | `` (none)             | Package to install with `xget`, e.g. `owner/repo`. If omitted, only setup (install + `PATH`) is performed.                         |
+| `tag`           | no       | `` (latest)           | Tagged release of the package to install. Maps to `--tag`.                                                                         |
+| `binary`        | no       | `` (none)             | Rename a single extracted file to this name, keeping its extension. Ignored when multiple files are extracted. Maps to `--binary`. |
+| `prerelease`    | no       | `false`               | Whether to include prerelease versions of the package. Maps to `--pre-release`.                                                    |
+| `asset-filters` | no       | `` (none)             | Filters to apply to package assets; one matcher per line. Each line maps to `--asset`.                                             |
+| `file-filter`   | no       | `` (none)             | Glob selecting which files to extract from the archive. Maps to `--file`.                                                          |
+| `all-files`     | no       | `false`               | Extract all candidate files from the archive. Maps to `--all`.                                                                     |
+| `ignore`        | no       | `` (none)             | Patterns of assets to ignore; one matcher per line. Each line maps to `--ignore`.                                                  |
+| `skip-verify`   | no       | `false`               | Whether to skip verification of the downloaded package. Verification (`--verify`) is performed by default.                         |
+| `provider`      | no       | `` (GitHub)           | Release source profile to use: `github`, `gitlab`, or a named profile from the xget config. Maps to `--provider`.                  |
+| `args`          | no       | `` (none)             | Arguments to pass to `xget` after the package, one per line. When set, **no other flags are added automatically**.                 |
 
 Unless `args` is set, the action always runs `xget` with `--to /usr/local/bin`,
 `--non-interactive`, and `--untracked`.
 
 ## Outputs
 
-| Name | Description |
-| --- | --- |
+| Name           | Description                               |
+| -------------- | ----------------------------------------- |
 | `xget-version` | The version of `xget` that was installed. |
 
 ## License

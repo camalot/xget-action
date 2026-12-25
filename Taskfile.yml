@@ -66,14 +66,14 @@ tasks:
       - tools:verify
     desc: Lint the project
     cmds:
-      - pnpx eslint "**/*.ts" --config .github/linters/eslint.config.js
+      - pnpx eslint "**/*.ts" --config .github/linters/eslint.config.mjs
 
   lint:fix:
     deps:
       - tools:verify
     desc: Fix lint issues
     cmds:
-      - pnpx eslint "**/*.ts" --fix --config .github/linters/eslint.config.js
+      - pnpx eslint "**/*.ts" --fix --config .github/linters/eslint.config.mjs
 
   test:coverage:
     deps:

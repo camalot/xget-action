@@ -6,13 +6,13 @@ binary, and can optionally run it to install a package.
 
 ## Quick commands
 
-| Task | Command |
-| --- | --- |
-| Install deps | `npm ci` |
-| Tests (Jest + coverage) | `npm test` |
-| Lint | `npm run lint` / `npm run lint:fix` |
-| Format | `npm run format` / `npm run format-check` |
-| Build bundled `dist/` | `npm run build` |
+| Task                         | Command                                               |
+| ---------------------------- | ----------------------------------------------------- |
+| Install deps                 | `npm ci`                                              |
+| Tests (Jest + coverage)      | `npm test`                                            |
+| Lint                         | `npm run lint` / `npm run lint:fix`                   |
+| Format                       | `npm run format` / `npm run format-check`             |
+| Build bundled `dist/`        | `npm run build`                                       |
 | Everything before committing | `npm run pre-checkin` (format, lint:fix, build, test) |
 
 - The Node version is pinned in `.nvmrc`. `package.json` requires `>=24`.
@@ -54,7 +54,7 @@ Update all of these together:
 
 1. `action.yml`: add the input with a description and default.
 2. `src/context.ts`: add it to `ActionInputs` and `getInputs()`. Use `getBooleanInput` or
-    `getMultilineInput` where appropriate.
+   `getMultilineInput` where appropriate.
 3. `src/xget-cli.ts`: map it to an xget flag in `buildXgetArgs()`, if it maps to one.
 4. `__tests__/`: add or adjust tests (e.g. `xget-cli.test.ts`).
 5. `README.md`: update the inputs table and examples.
@@ -78,7 +78,7 @@ Update all of these together:
 - Keep the action cross-platform (Linux, macOS, Windows runners; x64 and arm64). Use
   `path.join` and handle `.exe` binary names through `platform.ts`.
 - Tests must not hit the network; mock `@actions/*` modules and HTTP calls with Jest.
-- Formatting follows `.prettierrc.json`. Linting follows `.github/linters/eslint.config.js`.
+- Formatting follows `.prettierrc.json`. Linting follows `.github/linters/eslint.config.mjs`.
   CI also runs super-linter (`camalot/actions/smells/lint`), which checks YAML, Markdown,
   spelling, secrets (gitleaks), and workflow security (zizmor).
 - Workflows use `permissions: {}` at the top level, least-privilege per job, and
