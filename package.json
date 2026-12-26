@@ -5,7 +5,7 @@
   "private": true,
   "description": "GitHub Action for xget",
   "main": "lib/xget-action.js",
-  "packageManager": "pnpm@12.30.1",
+  "packageManager": "pnpm@12.31.0",
   "engines": {
     "node": ">=26.0.0"
   },
